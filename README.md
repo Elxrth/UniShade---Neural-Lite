@@ -1,9 +1,4 @@
-# Neural Lite (`unishade.neural`)
-
-![Status](https://shields.io)
-![Platform](https://shields.io)
-![Runtime](https://shields.io)
-![Backend](https://shields.io)
+# Neural Lite (`For Unishade`)
 
 **An experimental Unishade add-on** powered by an ultra-lightweight neural network (2–3 convolutions, ESPCN-style) designed to inject fine detail into game frames at minimal performance cost.
 
